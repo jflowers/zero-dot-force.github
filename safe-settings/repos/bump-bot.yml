@@ -1,0 +1,19 @@
+# Repo override: bump-bot.
+#
+# bump-bot reviews, merges and contains Dependabot updates with agents.
+# See unbound-force/unbound-force#1237 for the design. unbound-force runs
+# its own instance from unbound-force/dependency-ops.
+#
+# Discoverability: the shared unbound-force / zero-dot-force topics group
+# the org's repos in search. safe-settings replaces the full topic list on
+# sync, so add topics here, not in the GitHub UI. Add a homepage once the
+# Unbound Force site has a section for bump-bot.
+repository:
+  topics:
+    - unbound-force
+    - zero-dot-force
+    - dependabot
+    - dependency-management
+    - supply-chain-security
+    - ai-agents
+    - github-app

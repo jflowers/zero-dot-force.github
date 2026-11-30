@@ -8,6 +8,7 @@
 # than the org-wide defaults.
 
 suborgrepos:
+  - bump-bot
   - reading-stone
   - review-council
   - snake-eyes

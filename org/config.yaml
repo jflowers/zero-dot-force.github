@@ -36,6 +36,10 @@ orgs:
         default_branch: main
         description: Organization configuration and governance
         has_projects: true
+      bump-bot:
+        default_branch: main
+        description: "Agents that review and merge dependency updates on their own, and contain a bad version when one gets through."
+        has_projects: true
       reading-stone:
         default_branch: main
         description: "TypeScript analyzer for Gaze: finds side effects and maps each test to the assertions that verify them."
@@ -74,6 +78,7 @@ orgs:
           - sonupreetam
         repos:
           .github: write
+          bump-bot: write
           reading-stone: write
           review-council: write
           snake-eyes: write
